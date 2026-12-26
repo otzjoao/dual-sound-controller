@@ -135,7 +135,7 @@ lib/
 ├── screens/
 │   └── home_screen.dart
 ├── services/
-│   └── bluetooth_service.dart        (planejado)
+│   └── bluetooth_service.dart
 └── widgets/
     └── device_card.dart
 ```
@@ -162,7 +162,7 @@ screens/
 └── home_screen.dart
 ```
 
-A `HomeScreen` apresenta os dispositivos e será posteriormente conectada à camada Bluetooth.
+A `HomeScreen` apresenta os dispositivos e está conectada à camada Bluetooth via `BluetoothService`.
 
 ### `widgets/`
 
@@ -193,7 +193,7 @@ A utilização de modelos evita que regras de negócio e dados do Bluetooth fiqu
 
 Concentrará a lógica de comunicação externa da aplicação.
 
-O serviço Bluetooth será responsável por operações como:
+O serviço Bluetooth é responsável por operações como:
 
 ```text
 Buscar dispositivos
@@ -221,7 +221,8 @@ A primeira versão da interface já possui uma tela inicial com:
 - Seção de dispositivos;
 - Estado de conexão;
 - Card de dispositivo;
-- Botão para busca de dispositivos.
+- Botão para busca de dispositivos;
+- Serviço Bluetooth/BLE (`bluetooth_service.dart`) com descoberta de dispositivos.
 
 <p align="center">
   <img src="docs/images/Home_screen.png" alt="Tela inicial do Dual Sound Controller" width="320">
@@ -406,11 +407,11 @@ O desenvolvimento será realizado de forma incremental.
 
 ### Fase 2 — Bluetooth/BLE
 
-- [ ] Adicionar biblioteca BLE
+- [x] Adicionar biblioteca BLE (`flutter_blue_plus`)
 - [ ] Criar modelo de dispositivo
-- [ ] Criar serviço Bluetooth
-- [ ] Implementar descoberta
-- [ ] Exibir dispositivos encontrados
+- [x] Criar serviço Bluetooth
+- [x] Implementar descoberta
+- [x] Exibir dispositivos encontrados
 - [ ] Implementar conexão
 - [ ] Implementar desconexão
 - [ ] Descobrir serviços e características
