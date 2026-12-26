@@ -4,11 +4,7 @@ class DeviceCard extends StatelessWidget {
   final String name;
   final bool connected;
 
-  const DeviceCard({
-    super.key,
-    required this.name,
-    required this.connected,
-  });
+  const DeviceCard({super.key, required this.name, required this.connected});
 
   @override
   Widget build(BuildContext context) {
@@ -24,11 +20,7 @@ class DeviceCard extends StatelessWidget {
                 color: Colors.green.withValues(alpha: 0.15),
                 borderRadius: BorderRadius.circular(14),
               ),
-              child: const Icon(
-                Icons.bluetooth,
-                color: Colors.green,
-                size: 28,
-              ),
+              child: const Icon(Icons.bluetooth, color: Colors.green, size: 28),
             ),
 
             const SizedBox(width: 16),
@@ -50,9 +42,7 @@ class DeviceCard extends StatelessWidget {
                   Text(
                     connected ? 'Conectado' : 'Desconectado',
                     style: TextStyle(
-                      color: connected
-                          ? Colors.green
-                          : Colors.grey.shade500,
+                      color: connected ? Colors.green : Colors.grey.shade500,
                       fontSize: 13,
                     ),
                   ),
@@ -61,12 +51,8 @@ class DeviceCard extends StatelessWidget {
             ),
 
             Icon(
-              connected
-                  ? Icons.check_circle
-                  : Icons.circle_outlined,
-              color: connected
-                  ? Colors.green
-                  : Colors.grey.shade600,
+              connected ? Icons.check_circle : Icons.circle_outlined,
+              color: connected ? Colors.green : Colors.grey.shade600,
             ),
           ],
         ),
